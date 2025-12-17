@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Library v1.1</title>
+    <style>
+        body { font-family: Arial; background: #1a1a1a; color: white; margin: 0; padding: 20px; }
+        .header { text-align: center; margin-bottom: 30px; }
+        .movies { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .movie { background: #333; border-radius: 10px; padding: 15px; text-align: center; }
+        .movie img { width: 100%; height: 180px; object-fit: cover; border-radius: 5px; }
+        .movie h3 { margin: 10px 0 5px 0; color: #ff6b35; }
+        .genre { background: #555; padding: 5px 10px; border-radius: 15px; font-size: 12px; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🎬 Movie Library v1.1</h1>
+        <p>Your favorite movies with thumbnails</p>
+    </div>
+    
+    <div class="movies">
+        <div class="movie" th:each="movie : ${movies}">
+            <img th:src="'/thumbnails/' + ${movie.file.replace('.mp4', '_thumb.jpg')}" alt="Thumbnail">
+            <h3 th:text="${movie.title}"></h3>
+            <span class="genre" th:text="${movie.genre}"></span>
+        </div>
+    </div>
+</body>
+</html>

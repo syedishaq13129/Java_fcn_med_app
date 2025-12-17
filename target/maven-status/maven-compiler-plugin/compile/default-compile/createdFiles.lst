@@ -1,0 +1,9 @@
+com/example/MovieRepository.class
+com/example/MovieController.class
+com/example/MediaApplication.class
+com/example/AuthController.class
+com/example/DataLoader.class
+com/example/Movie.class
+com/example/UserRepository.class
+com/example/User.class
+com/example/ThumbnailController.class
